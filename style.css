@@ -47,7 +47,7 @@
     border-radius: 50%;
 }
 
-.temp {
+.temp {margin: 5px;
     font-size: 35px;
     font-weight: 400;
 }
@@ -68,9 +68,12 @@
     margin-top: 60px;
 }
 
-.col1 img,
-.col2 img {
-    width: 40px;
+.col1 .col-left img {
+    width: 50px;
+}
+
+.col2 .col-left img {
+    width: 60px;
 }
 
 .col1,
@@ -87,5 +90,5 @@
 
 .col-right {
     text-align: left;
-    margin-top: 10px;
+    margin-top: 20px;
 }
